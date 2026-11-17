@@ -406,27 +406,3 @@ service vendor.audio-hal /vendor/bin/hw/android.hardware.audio.service
     task_profiles ProcessCapacityHigh HighPerformance
     socket audio_hw_socket seqpacket 0666 system system
     onrestart restart audioserver
-
-on early-fs
-    start dbgprobe
-
-on fs
-    write /metadata/dbg_01_fs 1
-
-on post-fs
-    write /metadata/dbg_02_post_fs 1
-
-on late-fs
-    write /metadata/dbg_03_late_fs 1
-
-on post-fs-data
-    write /metadata/dbg_04_post_fs_data 1
-
-on boot
-    write /metadata/dbg_05_boot 1
-
-service dbgprobe /system/bin/sh -c "while true; do getprop > /metadata/dbg_props.txt 2>&1; dmesg > /metadata/dbg_dmesg.txt 2>&1; sleep 5; done"
-    user root
-    group root
-    disabled
-    oneshot

@@ -45,9 +45,7 @@ on fs
     chmod 0644 /persist/audio/us_manual_cal
 
 on late-fs
-    write /metadata/dbg_06_before_mount_all 1
     mount_all /vendor/etc/fstab.qcom --late
-    write /metadata/dbg_07_after_mount_all 1
 
 on post-fs-data
     restorecon_recursive /mnt/vendor/persist/rfs/msm/mpss
