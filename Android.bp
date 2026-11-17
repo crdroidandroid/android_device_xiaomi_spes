@@ -4,6 +4,7 @@ soong_namespace {
           "hardware/qcom-caf/common/libqti-perfd-client",
           "hardware/google/interfaces",
           "hardware/google/pixel/pixelstats",
+          "hardware/qcom-caf/bootctrl",
           "hardware/xiaomi",
           "vendor/qcom/opensource/usb/etc"
      ],

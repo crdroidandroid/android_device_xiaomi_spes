@@ -100,13 +100,15 @@ BOARD_KERNEL_CMDLINE += \
     service_locator.enable=1 \
     swiotlb=2048 \
     kpti=off \
-    kasan=off
+    kasan=off \
+    enforcing=0
 
 BOARD_KERNEL_CMDLINE +=  init.is_dt2w_sensor=1
 BOARD_KERNEL_CMDLINE +=  init.is_st2w_sensor=1
+BOARD_KERNEL_CMDLINE += printk.devkmsg=on
 
 TARGET_KERNEL_ARCH := arm64
-TARGET_KERNEL_CONFIG := vendor/bengal-perf_defconfig asano.config vendor/xiaomi/spes.config
+TARGET_KERNEL_CONFIG := vendor/bengal-perf_defconfig vendor/xiaomi/spes.config asano.config
 TARGET_KERNEL_SOURCE := kernel/xiaomi/spes
 TARGET_LINUX_KERNEL_VERSION := 4.19
 
