@@ -100,8 +100,7 @@ BOARD_KERNEL_CMDLINE += \
     service_locator.enable=1 \
     swiotlb=2048 \
     kpti=off \
-    kasan=off \
-    enforcing=0
+    kasan=off
 
 BOARD_KERNEL_CMDLINE +=  init.is_dt2w_sensor=1
 BOARD_KERNEL_CMDLINE +=  init.is_st2w_sensor=1
