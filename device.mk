@@ -411,6 +411,8 @@ PRODUCT_BOOT_JARS += \
     telephony-ext \
     xiaomi-telephony-stub
 
+PRODUCT_DEX_PREOPT_MODULE_CONFIGS += qti-telephony-common=disable
+
 # Thermal
 PRODUCT_PACKAGES += \
     android.hardware.thermal-service.qti
